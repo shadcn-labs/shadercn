@@ -22,6 +22,7 @@ export const ROUTES = {
   RSS: "/rss.xml",
   SITEMAP: "/sitemap.xml",
   SPONSOR: "/sponsor",
+  SUBSCRIBE: "/api/subscribe",
   VGPU_DOCS: "https://vgpu.labs.vercel.dev/docs",
   VGPU_GITHUB: "https://github.com/vercel-labs/vgpu",
 } as const;
